@@ -1,0 +1,11 @@
+### `requirements.txt`
+
+For your current notebook, keep it simple:
+
+```txt
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+notebook
